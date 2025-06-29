@@ -2,7 +2,7 @@
 
 # Connect a GitHub Repo with AWS
 
-**Project Link:** [View Project](http://learn.nextwork.org/projects/aws-devops-github)
+
 
 **Author:** Nithyasri Aleti  
 **Email:** anreddy137@gmail.com
