@@ -4,8 +4,8 @@
 
 **Project Link:** [View Project](http://learn.nextwork.org/projects/aws-security-guardduty)
 
-**Author:** Nithyasri Aleti  
-**Email:** anreddy137@gmail.com
+**Author:** Akanksh Bhusi
+**Email:** bhusiakanksha@gmail.com
 
 ---
 

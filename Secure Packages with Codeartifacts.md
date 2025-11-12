@@ -4,8 +4,8 @@
 
 **Project Link:** [View Project](http://learn.nextwork.org/projects/aws-devops-codeartifact-updated)
 
-**Author:** Nithyasri Aleti  
-**Email:** anreddy137@gmail.com
+**Author:** Akanksha Bhusi
+**Email:** bhusiakanksha@gmail.com
 
 ---
 
